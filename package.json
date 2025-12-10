@@ -1,0 +1,21 @@
+{
+  "name": "student-sign-in",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Clara",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.22.1",
+    "sequelize": "^6.34.0",
+    "tedious": "^16.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11",
+    "sqlite3": "^5.1.6"
+  }
+}
